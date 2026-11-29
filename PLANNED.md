@@ -3,10 +3,9 @@ Here, you can see all the planned PIDs and features.
 
 ## PIDs
 - RNV (Bus/Tram) [v2.3.0]
-- Manchester
-- Thomson-East Coast Line
-- Elizabeth-Line Heathrow
-- North Melbourne
+- Thomson-East Coast Line [v2.3.0]
+- Elizabeth-Line Heathrow [v2.3.0]
+- North Melbourne [v2.3.0]
 - DB (classic/2006) [don't know the name yet]
 - Nuremberg Central
 - Finland (big)
@@ -17,3 +16,4 @@ Here, you can see all the planned PIDs and features.
 - Finish VR (departure board)
 - Sydney (vertical)
 - London St. Pancras
+- Manchester
