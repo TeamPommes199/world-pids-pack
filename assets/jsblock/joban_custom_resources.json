@@ -720,6 +720,15 @@
 		},
 
 		{
+			"id": "elizabeth_line_heathrow",
+			"name": "Elizabeth Line (Heathrow)",
+			"background": "jsblock:assets/elizabeth_line/heathrow.png",
+			"thumbnail": "jsblock:assets/elizabeth_line/heathrow.png",
+			"scriptFiles": ["jsblock:scripts/heathrow.js"],
+			"blacklist": ["lcd_pids", "rv_pids", "rv_pids_sil_1", "rv_pids_sil_2", "pids_projector"]
+		},
+
+		{
 			"id": "rer_vertical",
 			"name": "RER (Vertical)",
 			"background": "jsblock:assets/rer_vertical/rer_vertical.png",

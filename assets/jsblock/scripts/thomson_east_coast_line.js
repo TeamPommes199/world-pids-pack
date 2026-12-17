@@ -49,7 +49,7 @@ function render(ctx, state, pids) {
                 for (let y = 0; y < arrivalList.length; y++) {
                     if (
                         arrivalList[y].routeNumber == arrival.routeNumber() &&
-                        arrivalList[y].platform == arrival.platform().name &&
+                        arrivalList[y].platform == arrival.platformName() &&
                         arrivalList[y].routeColor == arrival.routeColor() &&
                         arrivalList[y].destination == arrival.destination()
                     ) {
@@ -64,7 +64,7 @@ function render(ctx, state, pids) {
                 if (addArrival === true) {
                     arrivalList.push({
                         "routeNumber": arrival.routeNumber(),
-                        "platform": arrival.platform().name,
+                        "platform": arrival.platformName(),
                         "routeColor": arrival.routeColor(),
                         "destination": arrival.destination(),
                         "firstETA": arrival.arrivalTime(),
