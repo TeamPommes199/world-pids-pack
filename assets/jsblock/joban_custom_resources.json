@@ -729,6 +729,15 @@
 		},
 
 		{
+			"id": "melbourne",
+			"name": "Melbourne",
+			"background": "jsblock:assets/melbourne/multi_platform .png",
+			"thumbnail": "jsblock:assets/melbourne/single_platform.png",
+			"scriptFiles": ["jsblock:scripts/melbourne.js"],
+			"blacklist": ["pids_1a"]
+		},
+
+		{
 			"id": "rer_vertical",
 			"name": "RER (Vertical)",
 			"background": "jsblock:assets/rer_vertical/rer_vertical.png",

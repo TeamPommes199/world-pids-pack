@@ -2,10 +2,9 @@
 Here, you can see all the planned PIDs and features.
 
 ## PIDs
-- RNV (Bus/Tram) [v2.3.0]
-- North Melbourne [v2.3.0]
-- DB (classic/2006) [don't know the name yet]
-- Nuremberg Central
+- RNV (Bus/Tram) [v2.4.0]
+- DB (2006) [v2.4.0]
+- Nuremberg Central [v2.4.0]
 - Finland (big)
 - Rheinbahn (Light Rail)
 - Doha (Metro)
@@ -16,6 +15,7 @@ Here, you can see all the planned PIDs and features.
 - London St. Pancras
 - Manchester
 
-## Maybe adding sometimes
+## Features
 - Thomson East Coast Line: 
   - show cars on arrival
+  - display ads
